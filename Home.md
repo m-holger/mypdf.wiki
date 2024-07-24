@@ -5,7 +5,7 @@ main documentation. Please see the list of pages on the sidebar.
 
 The wiki also provides some information about recent and planned changes, including changes planned
 for qpdf 12 and the next steps in the [[pages epic|Pages epic : next steps]], the work to support
-more document level structure (such as the preservation of outlines) and page level
+more document-level structures (such as the preservation of outlines) and page level
 transformations (such as scaling). The information either has not made it into the manual yet, or
 goes into more detail than is provided in the manual and release notes.
 
