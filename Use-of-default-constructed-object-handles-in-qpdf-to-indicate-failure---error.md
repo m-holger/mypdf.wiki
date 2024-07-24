@@ -53,4 +53,4 @@ existing_flag = static_cast<bool>(some_method());
 
 **Important** Methods do not normally return null objects when successful. If it is possible that
 a null object will be returned, it is important to be aware of planned changes to null objects 
-described at https://github.com/qpdf/qpdf/wiki/null.md
+described at [[PDF null objects vs qpdf null objects]]
