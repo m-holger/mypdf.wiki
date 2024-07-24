@@ -17,4 +17,4 @@ Changes to the treatment of uninitialized object handles and null objects are pl
 qpdf 11.10 and qpdf 12. for details see
 
 - [[PDF null objects vs qpdf null objects]]
-- [[Use of default constructed object handles in qpdf to indicate failure / error]]
+- [[Use of default constructed object handles in qpdf to indicate failure or error]]
