@@ -64,4 +64,4 @@ shared nulls), and if so, replace such nulls with a freshly constructed null usi
 return type / variable type, which would distinguish between a missing object handle and an 
 uninitialized object handle.
 
-(To comment, please go to https://github.com/qpdf/qpdf/discussions/xxxx)
+(To comment, please go to the [discussion](https://github.com/qpdf/qpdf/discussions/xxxx)
